@@ -40,7 +40,7 @@ services:
     volumes:
       - ./otel-collector-config.yaml:/etc/otelcol-contrib/config.yaml
     ports:
-      - 4319:4319
+      - "127.0.0.1:4319:4319"
     env_file:
       - ../../env.txt
     networks:
